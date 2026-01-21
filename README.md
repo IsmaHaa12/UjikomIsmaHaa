@@ -54,3 +54,10 @@ Project ini adalah sistem pemesanan tiket travel sederhana yang terdiri dari:
 # clone repo
 git clone <url-repo-kamu>
 cd <nama-folder-repo>
+
+cd backend
+npm install
+# atau bun install (kalau pakai Bun)
+
+cd frontend
+npm install
